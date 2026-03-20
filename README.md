@@ -100,6 +100,6 @@ User → Streamlit UI → FastAPI → ML Model
 
 ---
 
-## 👨‍💻 Author
+## Author
 
 Soma Vignesh Sivakumar
