@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: travel-api-deployment
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: travel-api
+  template:
+    metadata:
+      labels:
+        app: travel-api
+    spec:
+      containers:
+      - name: travel-api
+        image: travel-api
+        imagePullPolicy: Never
+        ports:
+        - containerPort: 8000
